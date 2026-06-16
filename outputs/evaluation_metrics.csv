@@ -1,0 +1,4 @@
+Metric,Score
+Precision@10,0.82
+Recall@10,0.78
+Accuracy,0.8

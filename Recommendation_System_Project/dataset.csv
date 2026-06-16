@@ -1,0 +1,1001 @@
+User_ID,Module_ID,Module_Category,Skill_Name,Time_Spent_Minutes,Completion_Status,Rating,Last_Access_Date
+U041,M004,AI,Data Science,199,In Progress,2,2026-02-21
+U009,M024,AI,Business Analytics,183,Not Started,5,2026-05-02
+U038,M014,AI,Azure,17,Completed,2,2026-02-16
+U033,M020,AI,Linux,153,Completed,5,2025-11-13
+U015,M015,DevOps,Data Engineering,81,Completed,2,2025-06-23
+U028,M011,Analytics,Excel Analytics,49,Completed,3,2026-04-24
+U006,M013,AI,AWS,101,In Progress,5,2026-01-31
+U052,M002,Database,Deep Learning,127,Not Started,1,2025-12-04
+U006,M018,Analytics,Docker,222,Not Started,5,2025-12-12
+U037,M007,Database,Tableau,27,Completed,2,2026-01-18
+U006,M008,AI,NLP,107,In Progress,4,2025-07-25
+U054,M012,Programming,Cloud Computing,104,In Progress,2,2025-07-07
+U018,M023,Database,Java,175,Completed,5,2025-07-25
+U011,M018,Database,Docker,72,Completed,4,2025-12-03
+U018,M021,Database,GitHub,152,Completed,3,2026-05-18
+U015,M002,Analytics,Deep Learning,112,In Progress,1,2026-02-27
+U059,M019,Database,Kubernetes,90,Completed,4,2025-11-25
+U057,M021,Cloud,GitHub,46,In Progress,2,2026-02-09
+U048,M018,DevOps,Docker,77,Not Started,5,2025-11-08
+U058,M019,Cloud,Kubernetes,102,Completed,2,2025-09-28
+U032,M003,AI,Python Programming,230,Completed,2,2025-07-29
+U011,M022,Cloud,Web Development,162,Completed,4,2025-12-02
+U039,M015,DevOps,Data Engineering,74,Not Started,1,2025-07-02
+U047,M004,Database,Data Science,236,Not Started,3,2025-07-22
+U022,M004,Analytics,Data Science,121,Completed,4,2026-06-14
+U047,M024,Analytics,Business Analytics,138,Completed,5,2026-04-22
+U056,M021,Analytics,GitHub,225,Not Started,5,2025-08-08
+U013,M005,Analytics,SQL Basics,205,Completed,5,2025-09-17
+U059,M001,DevOps,Machine Learning,92,In Progress,1,2026-04-19
+U060,M012,Analytics,Cloud Computing,71,Completed,2,2025-08-29
+U006,M003,Database,Python Programming,134,Completed,5,2026-04-12
+U009,M022,Cloud,Web Development,150,Completed,3,2025-09-18
+U056,M020,Cloud,Linux,64,Not Started,2,2026-01-07
+U026,M022,Database,Web Development,105,In Progress,5,2025-10-27
+U008,M008,Programming,NLP,26,In Progress,1,2025-08-18
+U036,M008,DevOps,NLP,66,Completed,1,2025-06-18
+U041,M002,Programming,Deep Learning,27,Completed,3,2026-05-10
+U033,M008,Analytics,NLP,181,In Progress,2,2025-09-12
+U009,M024,DevOps,Business Analytics,157,In Progress,2,2025-10-16
+U052,M014,Programming,Azure,34,Completed,4,2025-12-16
+U028,M014,Cloud,Azure,231,Not Started,1,2025-07-06
+U042,M021,AI,GitHub,25,In Progress,3,2026-04-21
+U016,M007,Programming,Tableau,147,In Progress,2,2025-11-11
+U012,M009,Cloud,Computer Vision,73,Completed,4,2025-09-07
+U007,M002,Database,Deep Learning,148,Completed,1,2026-02-14
+U011,M014,Cloud,Azure,133,Completed,4,2026-05-16
+U011,M013,AI,AWS,109,In Progress,4,2026-01-20
+U028,M023,Database,Java,210,Not Started,4,2026-03-28
+U013,M010,Programming,Statistics,24,Not Started,5,2026-05-15
+U048,M011,AI,Excel Analytics,22,Not Started,4,2025-10-01
+U059,M017,Programming,Spark,24,Not Started,1,2026-03-12
+U005,M020,AI,Linux,182,Completed,4,2026-04-15
+U057,M019,Programming,Kubernetes,158,Not Started,1,2025-08-02
+U006,M014,Database,Azure,159,Not Started,5,2026-01-05
+U060,M009,Programming,Computer Vision,181,Not Started,3,2026-02-13
+U017,M013,Programming,AWS,181,Not Started,3,2025-10-24
+U021,M025,AI,AI Ethics,12,In Progress,5,2025-08-31
+U007,M003,DevOps,Python Programming,64,Not Started,3,2026-04-09
+U060,M012,AI,Cloud Computing,235,Completed,3,2026-01-21
+U011,M015,DevOps,Data Engineering,190,In Progress,5,2025-07-16
+U034,M001,Database,Machine Learning,219,Not Started,3,2025-07-11
+U007,M005,Analytics,SQL Basics,39,Completed,5,2026-03-28
+U018,M010,DevOps,Statistics,63,Not Started,3,2026-03-03
+U044,M021,Analytics,GitHub,139,In Progress,3,2026-05-20
+U006,M021,Cloud,GitHub,222,In Progress,1,2026-06-14
+U022,M025,Programming,AI Ethics,173,In Progress,2,2025-11-01
+U036,M023,Cloud,Java,153,Completed,1,2026-05-08
+U057,M023,Programming,Java,149,Completed,3,2025-08-21
+U036,M005,Cloud,SQL Basics,42,Completed,3,2025-12-11
+U058,M002,Analytics,Deep Learning,63,Not Started,2,2025-07-09
+U007,M012,DevOps,Cloud Computing,236,In Progress,5,2026-03-28
+U060,M008,Programming,NLP,214,Completed,4,2026-06-03
+U012,M024,Analytics,Business Analytics,210,In Progress,2,2026-01-30
+U011,M023,AI,Java,107,Completed,4,2026-02-22
+U013,M015,Analytics,Data Engineering,88,Completed,2,2026-06-03
+U043,M007,Cloud,Tableau,94,In Progress,1,2026-01-24
+U023,M021,DevOps,GitHub,112,Not Started,5,2025-12-28
+U002,M004,Analytics,Data Science,55,Not Started,3,2026-05-27
+U007,M020,Cloud,Linux,98,Not Started,3,2025-11-04
+U039,M017,AI,Spark,108,Not Started,2,2026-02-05
+U003,M023,Cloud,Java,10,Not Started,5,2025-06-29
+U047,M024,Database,Business Analytics,181,Completed,3,2025-11-07
+U005,M022,Analytics,Web Development,169,In Progress,1,2026-01-13
+U033,M010,Database,Statistics,114,In Progress,4,2025-06-24
+U019,M018,Programming,Docker,59,In Progress,4,2025-07-04
+U048,M006,DevOps,Power BI,155,In Progress,4,2025-09-08
+U054,M001,Analytics,Machine Learning,83,Completed,4,2025-08-23
+U039,M021,Analytics,GitHub,129,In Progress,4,2025-07-05
+U014,M017,Cloud,Spark,213,Not Started,2,2025-07-13
+U006,M010,DevOps,Statistics,179,Not Started,5,2025-12-26
+U006,M025,Programming,AI Ethics,182,In Progress,2,2026-03-06
+U010,M001,AI,Machine Learning,72,In Progress,5,2026-05-09
+U030,M014,Database,Azure,157,Completed,4,2025-10-05
+U026,M008,Programming,NLP,177,Not Started,1,2026-04-22
+U050,M014,Programming,Azure,55,Not Started,5,2025-10-21
+U004,M018,Programming,Docker,227,Completed,4,2026-04-08
+U052,M015,Database,Data Engineering,145,Not Started,5,2026-01-04
+U049,M015,DevOps,Data Engineering,218,Not Started,5,2025-11-09
+U054,M018,Cloud,Docker,239,Completed,4,2025-10-28
+U017,M025,Programming,AI Ethics,225,Not Started,3,2025-09-22
+U032,M021,Programming,GitHub,80,In Progress,1,2026-01-20
+U016,M009,Analytics,Computer Vision,91,Not Started,1,2026-04-06
+U010,M008,Cloud,NLP,187,Completed,2,2026-05-14
+U027,M014,Analytics,Azure,148,In Progress,4,2026-05-15
+U014,M014,Cloud,Azure,207,Not Started,1,2025-08-25
+U025,M016,AI,Big Data,100,In Progress,4,2025-11-13
+U035,M024,Database,Business Analytics,149,Not Started,2,2025-10-09
+U015,M009,Cloud,Computer Vision,134,Completed,4,2025-12-25
+U043,M022,Cloud,Web Development,195,Completed,4,2026-04-11
+U040,M018,AI,Docker,110,Not Started,5,2025-07-11
+U002,M003,Database,Python Programming,119,Completed,4,2026-03-14
+U004,M009,Cloud,Computer Vision,93,Completed,4,2025-12-30
+U022,M025,Cloud,AI Ethics,81,In Progress,3,2026-05-05
+U031,M001,Database,Machine Learning,148,Completed,3,2026-02-21
+U042,M003,Database,Python Programming,20,Completed,2,2026-03-05
+U054,M001,DevOps,Machine Learning,49,Completed,2,2025-10-16
+U043,M004,DevOps,Data Science,65,In Progress,3,2025-12-09
+U011,M020,DevOps,Linux,201,Not Started,1,2026-03-24
+U020,M004,DevOps,Data Science,16,In Progress,5,2025-07-04
+U059,M013,Cloud,AWS,193,Completed,1,2025-08-16
+U045,M021,Programming,GitHub,36,Not Started,3,2025-06-30
+U039,M004,DevOps,Data Science,210,Completed,3,2025-09-16
+U028,M022,Analytics,Web Development,27,Not Started,3,2026-06-09
+U055,M014,Cloud,Azure,37,In Progress,3,2025-07-25
+U058,M015,Database,Data Engineering,49,In Progress,2,2025-09-21
+U042,M009,DevOps,Computer Vision,216,Not Started,4,2025-10-20
+U028,M024,DevOps,Business Analytics,78,In Progress,2,2026-05-02
+U018,M015,Programming,Data Engineering,202,In Progress,5,2025-08-07
+U043,M013,Analytics,AWS,17,In Progress,3,2026-03-14
+U032,M007,Analytics,Tableau,214,In Progress,3,2026-01-23
+U057,M020,Database,Linux,235,In Progress,5,2026-06-10
+U034,M007,AI,Tableau,71,Not Started,4,2025-10-08
+U036,M025,Programming,AI Ethics,186,In Progress,4,2025-10-29
+U051,M001,AI,Machine Learning,85,Completed,4,2025-06-26
+U016,M010,Database,Statistics,158,In Progress,4,2025-09-05
+U034,M012,Cloud,Cloud Computing,200,Not Started,3,2025-12-17
+U045,M015,Analytics,Data Engineering,88,In Progress,2,2026-04-15
+U047,M007,Analytics,Tableau,40,Not Started,5,2025-06-27
+U012,M007,Programming,Tableau,199,In Progress,3,2025-08-18
+U049,M017,DevOps,Spark,82,Completed,2,2026-01-15
+U015,M012,Programming,Cloud Computing,87,Completed,5,2026-04-12
+U018,M002,AI,Deep Learning,151,In Progress,2,2025-07-24
+U056,M025,Cloud,AI Ethics,36,Completed,5,2026-01-21
+U031,M016,Cloud,Big Data,97,Completed,1,2026-02-06
+U056,M016,AI,Big Data,220,Completed,4,2025-10-07
+U005,M019,Database,Kubernetes,185,Completed,2,2026-03-31
+U052,M019,Analytics,Kubernetes,31,Completed,1,2025-09-03
+U049,M014,DevOps,Azure,162,Not Started,2,2025-09-21
+U025,M015,Cloud,Data Engineering,86,Not Started,4,2026-01-10
+U037,M020,AI,Linux,166,Not Started,1,2026-03-01
+U041,M007,Analytics,Tableau,179,Completed,2,2026-02-13
+U012,M018,AI,Docker,50,Completed,4,2025-10-28
+U045,M020,Cloud,Linux,84,Completed,2,2026-01-19
+U046,M010,Database,Statistics,230,In Progress,1,2025-06-29
+U015,M009,Database,Computer Vision,160,Not Started,2,2025-11-10
+U008,M018,Programming,Docker,175,Completed,3,2026-04-04
+U005,M002,Programming,Deep Learning,212,In Progress,5,2025-08-28
+U059,M010,Cloud,Statistics,41,In Progress,3,2025-06-22
+U026,M009,DevOps,Computer Vision,148,In Progress,4,2026-05-05
+U039,M002,Cloud,Deep Learning,198,In Progress,5,2026-02-07
+U002,M003,Programming,Python Programming,182,Not Started,5,2026-06-05
+U049,M022,Analytics,Web Development,157,Completed,2,2025-10-18
+U034,M021,Cloud,GitHub,81,Completed,5,2025-11-04
+U041,M016,AI,Big Data,130,In Progress,4,2025-12-27
+U021,M022,AI,Web Development,229,Completed,3,2025-11-17
+U045,M016,Analytics,Big Data,179,In Progress,5,2026-05-28
+U030,M003,Analytics,Python Programming,74,In Progress,1,2025-11-21
+U056,M017,AI,Spark,178,Not Started,4,2025-11-16
+U004,M007,DevOps,Tableau,102,Not Started,4,2025-07-30
+U029,M025,AI,AI Ethics,62,In Progress,5,2026-04-09
+U060,M010,Cloud,Statistics,235,Not Started,4,2026-04-14
+U002,M021,DevOps,GitHub,214,Completed,2,2026-01-07
+U036,M001,DevOps,Machine Learning,114,Completed,2,2026-04-18
+U030,M004,Database,Data Science,223,Completed,4,2026-01-17
+U033,M023,Analytics,Java,116,In Progress,4,2026-02-11
+U030,M018,Programming,Docker,108,Completed,5,2025-09-28
+U048,M005,AI,SQL Basics,80,In Progress,3,2025-09-29
+U018,M001,Analytics,Machine Learning,195,In Progress,5,2025-08-23
+U043,M016,Programming,Big Data,124,Not Started,4,2025-12-21
+U022,M018,DevOps,Docker,106,In Progress,3,2026-03-11
+U045,M008,DevOps,NLP,108,Completed,4,2026-05-24
+U021,M024,Cloud,Business Analytics,190,In Progress,4,2025-07-11
+U051,M021,Programming,GitHub,136,Completed,2,2025-10-01
+U038,M011,AI,Excel Analytics,233,In Progress,1,2025-09-19
+U059,M015,AI,Data Engineering,194,Completed,4,2025-07-15
+U010,M003,Cloud,Python Programming,210,In Progress,3,2025-07-31
+U045,M013,Database,AWS,30,In Progress,5,2025-12-03
+U021,M021,Database,GitHub,237,In Progress,5,2026-05-28
+U040,M003,Programming,Python Programming,171,Not Started,3,2026-02-19
+U048,M003,Cloud,Python Programming,35,Not Started,1,2025-10-31
+U011,M023,Analytics,Java,17,Completed,3,2026-05-18
+U019,M012,Analytics,Cloud Computing,120,Completed,2,2025-09-17
+U027,M019,Database,Kubernetes,212,Completed,2,2026-03-18
+U006,M020,Cloud,Linux,168,Not Started,2,2025-10-04
+U059,M019,Programming,Kubernetes,69,In Progress,3,2025-10-23
+U017,M022,AI,Web Development,240,In Progress,3,2025-07-04
+U035,M006,AI,Power BI,123,In Progress,5,2026-01-13
+U041,M014,Database,Azure,74,In Progress,3,2026-03-06
+U025,M016,AI,Big Data,70,In Progress,5,2025-12-14
+U037,M010,Database,Statistics,85,Completed,4,2026-01-26
+U001,M019,Database,Kubernetes,209,Not Started,1,2025-08-09
+U048,M016,Analytics,Big Data,208,Completed,5,2025-12-17
+U015,M021,Programming,GitHub,168,In Progress,2,2025-07-29
+U007,M021,Database,GitHub,20,In Progress,4,2026-05-29
+U038,M012,Database,Cloud Computing,43,Completed,3,2025-12-30
+U048,M014,Programming,Azure,61,Completed,5,2025-12-10
+U034,M017,Analytics,Spark,222,Completed,3,2025-10-12
+U052,M010,Database,Statistics,232,In Progress,1,2025-10-19
+U005,M005,Programming,SQL Basics,230,Not Started,4,2025-09-03
+U024,M003,Cloud,Python Programming,13,In Progress,5,2026-04-13
+U030,M012,Database,Cloud Computing,201,Not Started,3,2025-08-20
+U025,M021,Analytics,GitHub,37,Not Started,2,2025-10-17
+U002,M020,DevOps,Linux,93,Not Started,2,2025-07-19
+U005,M021,Cloud,GitHub,189,In Progress,4,2026-04-17
+U009,M002,AI,Deep Learning,87,In Progress,1,2026-04-27
+U016,M018,Programming,Docker,109,In Progress,3,2025-07-07
+U048,M023,DevOps,Java,117,Not Started,2,2025-11-15
+U042,M004,Cloud,Data Science,167,In Progress,3,2026-05-30
+U045,M012,Programming,Cloud Computing,123,In Progress,2,2025-12-12
+U007,M022,Analytics,Web Development,149,Not Started,3,2026-05-15
+U026,M009,Programming,Computer Vision,41,In Progress,1,2025-07-11
+U014,M021,Database,GitHub,162,Completed,1,2025-12-27
+U016,M005,DevOps,SQL Basics,62,Completed,5,2026-03-01
+U038,M007,Programming,Tableau,94,Completed,5,2026-06-14
+U018,M005,Programming,SQL Basics,148,In Progress,2,2026-04-20
+U043,M001,Programming,Machine Learning,13,In Progress,2,2025-08-18
+U021,M001,Programming,Machine Learning,77,Completed,2,2025-11-12
+U034,M004,Database,Data Science,26,In Progress,4,2025-12-12
+U033,M019,AI,Kubernetes,125,Not Started,2,2025-08-05
+U003,M024,Database,Business Analytics,143,In Progress,4,2025-07-21
+U002,M002,Cloud,Deep Learning,226,In Progress,4,2025-06-29
+U007,M016,Database,Big Data,123,Completed,1,2026-01-02
+U039,M005,AI,SQL Basics,42,In Progress,5,2025-07-26
+U038,M018,Database,Docker,93,In Progress,5,2025-09-17
+U019,M015,DevOps,Data Engineering,164,In Progress,1,2025-06-21
+U008,M021,Database,GitHub,234,Not Started,2,2025-11-07
+U029,M008,Cloud,NLP,96,In Progress,4,2025-11-15
+U047,M004,Analytics,Data Science,119,In Progress,3,2025-12-06
+U010,M022,Cloud,Web Development,27,Completed,1,2026-04-29
+U028,M004,Database,Data Science,199,In Progress,2,2025-09-04
+U004,M019,DevOps,Kubernetes,153,In Progress,1,2025-11-17
+U023,M022,Cloud,Web Development,232,Not Started,1,2026-01-19
+U039,M010,Analytics,Statistics,36,Not Started,5,2026-02-27
+U010,M022,Cloud,Web Development,67,Completed,3,2025-09-04
+U024,M004,Analytics,Data Science,156,Completed,4,2025-09-01
+U050,M020,DevOps,Linux,182,Not Started,5,2026-06-02
+U039,M022,Database,Web Development,78,Completed,2,2026-01-27
+U045,M025,Analytics,AI Ethics,96,In Progress,1,2026-03-15
+U056,M005,DevOps,SQL Basics,178,In Progress,1,2026-04-04
+U048,M021,AI,GitHub,33,Not Started,5,2026-02-25
+U025,M014,Cloud,Azure,97,Completed,3,2026-01-07
+U047,M011,DevOps,Excel Analytics,162,Completed,1,2026-03-28
+U011,M025,DevOps,AI Ethics,22,Not Started,1,2026-01-27
+U029,M022,Cloud,Web Development,134,Not Started,4,2025-11-15
+U018,M007,DevOps,Tableau,39,In Progress,4,2026-04-20
+U019,M022,Database,Web Development,161,In Progress,5,2025-07-09
+U020,M002,Programming,Deep Learning,111,Not Started,1,2026-06-12
+U014,M010,Programming,Statistics,206,Completed,3,2026-01-18
+U021,M004,AI,Data Science,137,Not Started,4,2026-03-18
+U009,M013,DevOps,AWS,190,Completed,5,2025-09-02
+U054,M022,Analytics,Web Development,28,In Progress,1,2025-11-04
+U002,M015,AI,Data Engineering,230,In Progress,5,2025-11-08
+U037,M013,Database,AWS,173,In Progress,3,2026-04-18
+U026,M001,Analytics,Machine Learning,53,Not Started,4,2025-06-27
+U059,M012,AI,Cloud Computing,121,Completed,2,2025-11-04
+U038,M013,DevOps,AWS,30,In Progress,3,2025-12-24
+U015,M011,Programming,Excel Analytics,29,Not Started,1,2025-09-17
+U033,M007,Analytics,Tableau,99,Not Started,2,2026-02-15
+U007,M005,Analytics,SQL Basics,60,Completed,5,2026-03-29
+U049,M025,Database,AI Ethics,29,Completed,4,2025-10-21
+U049,M019,DevOps,Kubernetes,124,Not Started,5,2025-07-21
+U041,M020,Analytics,Linux,231,Not Started,3,2026-03-30
+U029,M003,Cloud,Python Programming,123,Not Started,3,2026-01-26
+U038,M002,Analytics,Deep Learning,139,Completed,3,2025-10-22
+U029,M002,AI,Deep Learning,104,In Progress,1,2025-07-20
+U056,M003,DevOps,Python Programming,162,Not Started,4,2025-10-22
+U038,M018,Database,Docker,239,Completed,4,2025-08-27
+U042,M007,Analytics,Tableau,164,In Progress,5,2026-03-30
+U004,M015,AI,Data Engineering,217,In Progress,1,2025-09-30
+U042,M006,AI,Power BI,73,Not Started,4,2025-11-03
+U034,M017,DevOps,Spark,50,In Progress,3,2026-01-22
+U025,M014,Analytics,Azure,183,Not Started,1,2025-07-27
+U042,M011,AI,Excel Analytics,94,Completed,5,2025-07-03
+U025,M010,Analytics,Statistics,195,Not Started,5,2026-03-31
+U022,M003,DevOps,Python Programming,179,Completed,3,2026-01-08
+U042,M023,Database,Java,110,Completed,5,2025-06-18
+U006,M010,DevOps,Statistics,106,Not Started,3,2026-04-11
+U043,M023,Database,Java,185,Not Started,1,2025-07-20
+U043,M014,DevOps,Azure,102,Completed,3,2026-01-08
+U012,M007,Analytics,Tableau,206,In Progress,2,2026-02-20
+U009,M005,AI,SQL Basics,85,Completed,5,2025-09-12
+U054,M024,DevOps,Business Analytics,19,Not Started,3,2025-08-03
+U009,M020,Cloud,Linux,49,Completed,2,2025-06-26
+U050,M020,Programming,Linux,194,In Progress,1,2025-11-17
+U024,M022,Database,Web Development,70,In Progress,5,2026-01-21
+U049,M024,Cloud,Business Analytics,69,Not Started,2,2026-01-08
+U052,M016,Programming,Big Data,104,Not Started,5,2025-11-02
+U030,M025,Analytics,AI Ethics,209,In Progress,5,2025-09-18
+U027,M006,Programming,Power BI,215,Not Started,2,2026-02-07
+U004,M021,Cloud,GitHub,233,In Progress,5,2026-04-24
+U046,M017,AI,Spark,82,Completed,2,2026-01-27
+U029,M017,Programming,Spark,222,In Progress,1,2026-02-22
+U053,M015,Analytics,Data Engineering,16,In Progress,1,2025-11-25
+U033,M012,Programming,Cloud Computing,108,Completed,3,2026-02-21
+U002,M011,AI,Excel Analytics,224,Not Started,3,2026-04-02
+U009,M002,Analytics,Deep Learning,222,In Progress,2,2025-06-19
+U031,M015,DevOps,Data Engineering,11,Completed,1,2026-02-04
+U014,M005,DevOps,SQL Basics,196,Not Started,5,2025-11-11
+U008,M025,Analytics,AI Ethics,70,In Progress,1,2026-05-22
+U016,M014,Database,Azure,213,Not Started,4,2026-05-14
+U008,M016,DevOps,Big Data,147,Completed,5,2025-08-25
+U016,M023,Programming,Java,84,In Progress,1,2025-08-05
+U023,M008,DevOps,NLP,116,Completed,1,2025-09-20
+U024,M003,DevOps,Python Programming,149,Not Started,5,2025-09-05
+U002,M013,Cloud,AWS,21,Not Started,4,2025-12-06
+U017,M024,AI,Business Analytics,101,Completed,3,2026-02-12
+U047,M022,Database,Web Development,36,Not Started,3,2026-04-08
+U003,M012,DevOps,Cloud Computing,96,Not Started,2,2025-06-30
+U030,M023,Cloud,Java,171,Completed,2,2026-05-14
+U046,M025,Cloud,AI Ethics,19,In Progress,2,2026-05-24
+U051,M007,AI,Tableau,90,In Progress,5,2025-11-24
+U053,M018,Cloud,Docker,74,Completed,2,2026-01-20
+U023,M025,AI,AI Ethics,231,Not Started,3,2026-01-27
+U008,M012,Cloud,Cloud Computing,237,In Progress,4,2025-11-30
+U022,M006,Cloud,Power BI,187,In Progress,3,2025-09-23
+U018,M003,Database,Python Programming,118,Completed,4,2025-08-11
+U053,M006,DevOps,Power BI,85,In Progress,1,2026-05-06
+U021,M022,Analytics,Web Development,88,In Progress,5,2025-11-09
+U011,M023,Cloud,Java,99,In Progress,1,2025-12-17
+U040,M014,Analytics,Azure,173,Completed,1,2025-07-07
+U041,M013,Analytics,AWS,141,Not Started,2,2026-05-31
+U010,M020,Database,Linux,210,In Progress,1,2026-04-12
+U005,M008,Database,NLP,103,In Progress,4,2025-08-29
+U003,M020,Programming,Linux,183,In Progress,3,2025-12-07
+U029,M025,AI,AI Ethics,156,Completed,5,2025-12-10
+U026,M011,Database,Excel Analytics,81,Completed,1,2026-06-02
+U048,M006,Cloud,Power BI,142,In Progress,5,2026-04-16
+U017,M025,Analytics,AI Ethics,190,In Progress,2,2025-08-06
+U019,M023,Cloud,Java,61,Completed,2,2026-05-09
+U029,M006,Database,Power BI,123,Completed,3,2025-07-09
+U023,M023,AI,Java,150,Not Started,3,2026-01-13
+U055,M006,Database,Power BI,191,Not Started,2,2025-12-12
+U033,M008,AI,NLP,61,Completed,2,2025-10-06
+U002,M012,DevOps,Cloud Computing,156,In Progress,4,2025-09-06
+U009,M020,AI,Linux,26,In Progress,4,2025-10-13
+U034,M014,Cloud,Azure,220,Not Started,1,2026-04-12
+U021,M021,AI,GitHub,125,In Progress,5,2025-12-21
+U009,M025,DevOps,AI Ethics,173,Not Started,2,2026-04-10
+U028,M017,AI,Spark,222,Completed,5,2026-03-29
+U020,M006,Programming,Power BI,92,Not Started,2,2025-12-20
+U034,M010,AI,Statistics,74,Completed,5,2026-01-26
+U009,M021,Analytics,GitHub,167,Not Started,1,2025-10-01
+U042,M006,DevOps,Power BI,158,Completed,2,2025-07-13
+U040,M024,DevOps,Business Analytics,96,Not Started,1,2026-06-01
+U006,M002,Database,Deep Learning,207,Not Started,3,2025-07-17
+U014,M025,DevOps,AI Ethics,116,Not Started,1,2025-10-04
+U057,M021,DevOps,GitHub,84,Not Started,3,2025-10-11
+U016,M022,Cloud,Web Development,86,In Progress,1,2025-06-28
+U004,M006,Cloud,Power BI,116,In Progress,4,2026-03-03
+U022,M020,Programming,Linux,90,Not Started,3,2025-12-21
+U026,M005,Analytics,SQL Basics,141,Not Started,1,2026-01-03
+U016,M015,AI,Data Engineering,78,In Progress,2,2026-04-04
+U007,M002,Analytics,Deep Learning,108,Not Started,4,2026-02-08
+U056,M006,Analytics,Power BI,157,Not Started,3,2026-03-10
+U049,M006,Cloud,Power BI,141,In Progress,4,2026-01-09
+U032,M001,AI,Machine Learning,110,Not Started,4,2026-02-12
+U014,M019,Analytics,Kubernetes,22,Completed,3,2025-10-05
+U039,M021,Database,GitHub,130,In Progress,5,2026-06-11
+U055,M004,Cloud,Data Science,44,In Progress,3,2025-11-21
+U024,M002,Cloud,Deep Learning,23,Not Started,5,2026-03-08
+U024,M018,Analytics,Docker,28,In Progress,5,2025-10-28
+U049,M018,Analytics,Docker,221,Not Started,5,2026-04-16
+U009,M004,Cloud,Data Science,105,In Progress,5,2025-12-10
+U049,M005,Programming,SQL Basics,164,Not Started,4,2025-10-02
+U003,M002,AI,Deep Learning,45,Not Started,3,2025-10-16
+U034,M015,Programming,Data Engineering,165,Not Started,2,2025-12-30
+U060,M020,Analytics,Linux,51,In Progress,5,2026-01-13
+U038,M011,DevOps,Excel Analytics,222,Not Started,5,2025-10-08
+U046,M019,Analytics,Kubernetes,131,Completed,3,2025-12-28
+U044,M004,Cloud,Data Science,159,In Progress,1,2025-08-14
+U031,M009,Database,Computer Vision,210,Not Started,5,2026-02-19
+U047,M002,DevOps,Deep Learning,132,Completed,5,2025-07-28
+U047,M020,Cloud,Linux,47,Not Started,2,2026-05-30
+U037,M023,AI,Java,58,Completed,4,2026-01-06
+U027,M005,Cloud,SQL Basics,186,Completed,4,2025-10-02
+U050,M020,Cloud,Linux,233,Not Started,1,2025-06-19
+U009,M017,Programming,Spark,153,In Progress,4,2025-09-19
+U025,M011,Programming,Excel Analytics,127,Not Started,3,2025-09-09
+U023,M022,Database,Web Development,184,Not Started,3,2025-08-07
+U031,M007,Programming,Tableau,81,Not Started,3,2026-02-20
+U020,M025,Analytics,AI Ethics,190,Completed,4,2026-01-04
+U031,M012,DevOps,Cloud Computing,213,Not Started,3,2026-01-19
+U008,M019,Database,Kubernetes,149,In Progress,4,2025-12-21
+U050,M005,Analytics,SQL Basics,20,In Progress,1,2025-12-20
+U060,M015,Database,Data Engineering,75,Not Started,4,2026-02-26
+U013,M018,Analytics,Docker,153,Not Started,3,2026-04-06
+U007,M020,Database,Linux,160,Completed,2,2026-05-21
+U043,M017,Programming,Spark,173,Completed,1,2026-04-25
+U027,M011,Database,Excel Analytics,130,Completed,2,2026-06-13
+U036,M006,Cloud,Power BI,177,In Progress,4,2025-07-17
+U013,M025,Analytics,AI Ethics,92,In Progress,1,2026-05-01
+U042,M019,Programming,Kubernetes,146,Not Started,1,2026-03-18
+U027,M006,AI,Power BI,224,In Progress,4,2026-03-12
+U060,M024,Analytics,Business Analytics,234,Completed,1,2026-01-14
+U037,M020,AI,Linux,95,In Progress,4,2025-07-22
+U035,M017,Cloud,Spark,237,Completed,5,2025-10-19
+U018,M007,AI,Tableau,94,Completed,4,2025-07-19
+U017,M023,Programming,Java,13,Not Started,3,2026-01-15
+U037,M022,Programming,Web Development,54,Not Started,4,2025-11-09
+U033,M011,AI,Excel Analytics,112,Not Started,1,2026-03-13
+U009,M016,Analytics,Big Data,73,Completed,3,2025-12-01
+U016,M015,Analytics,Data Engineering,94,In Progress,5,2025-08-26
+U001,M009,Database,Computer Vision,102,Not Started,2,2026-05-15
+U043,M004,Cloud,Data Science,88,Completed,4,2025-06-29
+U033,M023,Analytics,Java,186,Completed,3,2025-12-09
+U040,M008,Programming,NLP,44,In Progress,2,2025-10-26
+U048,M020,Analytics,Linux,116,Not Started,5,2025-10-17
+U049,M018,Database,Docker,221,Completed,2,2025-07-02
+U049,M020,AI,Linux,144,In Progress,5,2025-06-20
+U024,M003,DevOps,Python Programming,38,Completed,5,2025-09-30
+U013,M019,DevOps,Kubernetes,48,Completed,3,2025-09-22
+U029,M004,Database,Data Science,62,Not Started,5,2025-10-08
+U006,M017,Cloud,Spark,217,Completed,4,2026-04-09
+U033,M014,Cloud,Azure,154,Completed,5,2025-10-22
+U044,M010,Database,Statistics,15,In Progress,3,2026-06-14
+U048,M007,DevOps,Tableau,28,Completed,4,2025-12-21
+U045,M003,DevOps,Python Programming,25,Completed,4,2026-05-30
+U019,M014,Programming,Azure,206,Completed,4,2025-12-06
+U058,M013,Cloud,AWS,232,In Progress,4,2026-05-05
+U044,M022,DevOps,Web Development,44,Not Started,3,2026-04-16
+U012,M018,Cloud,Docker,145,Completed,2,2026-06-14
+U049,M001,Analytics,Machine Learning,128,Not Started,5,2025-11-10
+U035,M013,Programming,AWS,73,In Progress,3,2026-03-28
+U018,M007,Database,Tableau,205,Completed,1,2025-07-12
+U027,M020,AI,Linux,71,Completed,1,2026-04-25
+U039,M002,Cloud,Deep Learning,163,Not Started,1,2026-02-10
+U048,M002,Cloud,Deep Learning,122,Completed,5,2026-02-24
+U049,M025,AI,AI Ethics,45,Not Started,3,2026-02-16
+U053,M024,DevOps,Business Analytics,91,Not Started,5,2025-07-06
+U053,M011,Programming,Excel Analytics,87,Completed,5,2026-02-22
+U027,M010,Analytics,Statistics,25,Not Started,5,2026-03-18
+U041,M022,Cloud,Web Development,152,In Progress,1,2025-12-21
+U042,M022,Cloud,Web Development,211,Not Started,3,2025-06-24
+U027,M014,Programming,Azure,86,In Progress,2,2025-09-13
+U031,M008,Programming,NLP,86,Not Started,2,2025-10-21
+U059,M002,DevOps,Deep Learning,115,In Progress,5,2025-09-17
+U009,M013,Programming,AWS,75,Completed,3,2025-07-19
+U006,M015,Analytics,Data Engineering,33,Not Started,2,2026-05-20
+U018,M013,Database,AWS,164,Not Started,1,2026-05-09
+U013,M025,DevOps,AI Ethics,195,Not Started,5,2026-02-24
+U031,M007,Analytics,Tableau,87,Completed,2,2026-03-10
+U048,M004,Database,Data Science,203,In Progress,2,2025-06-24
+U039,M023,Programming,Java,111,Completed,5,2026-01-02
+U050,M010,Cloud,Statistics,129,Not Started,3,2026-01-09
+U017,M012,DevOps,Cloud Computing,235,In Progress,4,2026-04-26
+U052,M024,Cloud,Business Analytics,204,In Progress,2,2025-12-08
+U021,M014,AI,Azure,154,Completed,2,2026-06-07
+U017,M018,DevOps,Docker,158,Not Started,4,2026-01-15
+U010,M007,Analytics,Tableau,68,In Progress,5,2026-02-10
+U032,M018,Database,Docker,185,In Progress,3,2025-10-08
+U047,M021,Database,GitHub,135,In Progress,2,2025-12-17
+U011,M005,Database,SQL Basics,149,In Progress,2,2025-09-11
+U042,M002,DevOps,Deep Learning,18,Completed,1,2026-06-12
+U027,M005,Database,SQL Basics,69,Completed,2,2026-06-11
+U014,M017,Cloud,Spark,105,Completed,5,2025-07-24
+U043,M020,Cloud,Linux,178,In Progress,1,2026-06-12
+U035,M018,Cloud,Docker,13,Completed,5,2026-01-26
+U035,M010,AI,Statistics,138,Not Started,4,2026-03-16
+U007,M004,DevOps,Data Science,48,Completed,2,2025-08-02
+U034,M009,Analytics,Computer Vision,78,In Progress,1,2025-12-06
+U026,M015,DevOps,Data Engineering,72,Not Started,2,2026-01-13
+U044,M003,Database,Python Programming,229,Not Started,1,2026-04-29
+U026,M013,Cloud,AWS,151,In Progress,1,2025-07-24
+U001,M023,Programming,Java,31,In Progress,4,2025-07-20
+U051,M011,DevOps,Excel Analytics,229,Completed,5,2026-05-25
+U015,M007,Database,Tableau,237,Not Started,4,2026-01-28
+U003,M003,Database,Python Programming,81,Not Started,5,2025-07-14
+U003,M006,Analytics,Power BI,14,Completed,5,2026-04-03
+U049,M023,Cloud,Java,29,In Progress,2,2025-08-31
+U016,M019,Cloud,Kubernetes,183,Not Started,3,2025-12-01
+U049,M024,Programming,Business Analytics,212,Not Started,1,2025-10-02
+U048,M012,AI,Cloud Computing,35,In Progress,2,2026-05-08
+U022,M020,DevOps,Linux,162,In Progress,3,2026-05-31
+U041,M009,Cloud,Computer Vision,135,Completed,3,2025-09-05
+U025,M014,Programming,Azure,184,Not Started,4,2026-05-03
+U050,M020,Analytics,Linux,214,Completed,1,2026-05-04
+U018,M005,Cloud,SQL Basics,192,Not Started,2,2025-11-28
+U021,M012,AI,Cloud Computing,33,Completed,3,2025-10-31
+U024,M025,Analytics,AI Ethics,36,Completed,1,2026-03-12
+U028,M015,DevOps,Data Engineering,152,Not Started,4,2026-04-24
+U002,M003,Analytics,Python Programming,151,Completed,5,2025-08-13
+U051,M011,Cloud,Excel Analytics,13,In Progress,4,2025-11-29
+U050,M003,Database,Python Programming,240,Not Started,2,2025-08-27
+U034,M006,Database,Power BI,107,Completed,2,2026-01-29
+U020,M009,Cloud,Computer Vision,47,Completed,2,2025-11-05
+U018,M014,Analytics,Azure,133,Completed,3,2026-02-07
+U016,M024,Database,Business Analytics,136,Not Started,5,2026-03-07
+U030,M004,Programming,Data Science,87,Completed,4,2025-12-27
+U054,M020,Cloud,Linux,215,In Progress,4,2025-12-26
+U028,M021,DevOps,GitHub,44,In Progress,3,2025-08-11
+U045,M007,Cloud,Tableau,90,Completed,4,2026-01-03
+U019,M024,Database,Business Analytics,172,In Progress,5,2026-02-11
+U021,M013,Analytics,AWS,219,In Progress,3,2026-04-18
+U060,M019,Programming,Kubernetes,161,Not Started,2,2025-07-01
+U050,M018,AI,Docker,196,In Progress,2,2025-11-03
+U052,M010,Database,Statistics,27,In Progress,4,2026-04-05
+U041,M010,Programming,Statistics,74,Not Started,2,2025-11-11
+U051,M013,AI,AWS,124,Not Started,4,2025-08-21
+U026,M018,DevOps,Docker,232,Not Started,4,2025-09-10
+U003,M012,Database,Cloud Computing,239,Not Started,5,2025-07-24
+U059,M003,AI,Python Programming,206,Completed,3,2026-03-22
+U042,M020,AI,Linux,154,Not Started,4,2025-12-28
+U051,M014,AI,Azure,12,Completed,3,2026-02-22
+U033,M024,DevOps,Business Analytics,152,Not Started,5,2026-02-22
+U029,M012,Cloud,Cloud Computing,128,Not Started,5,2025-06-27
+U033,M005,Analytics,SQL Basics,16,In Progress,1,2026-01-15
+U027,M003,AI,Python Programming,222,Not Started,2,2025-12-19
+U020,M011,Cloud,Excel Analytics,210,Completed,5,2025-10-11
+U023,M016,AI,Big Data,122,Not Started,4,2026-01-03
+U005,M010,AI,Statistics,217,Not Started,1,2026-06-04
+U055,M011,Database,Excel Analytics,37,Not Started,2,2026-02-11
+U034,M006,DevOps,Power BI,50,In Progress,5,2025-11-09
+U030,M008,Cloud,NLP,171,Completed,2,2025-07-23
+U043,M014,Cloud,Azure,17,Not Started,5,2026-03-06
+U029,M019,Cloud,Kubernetes,109,Completed,2,2026-03-02
+U018,M025,Database,AI Ethics,217,Completed,5,2026-04-24
+U052,M018,Programming,Docker,103,In Progress,2,2025-10-24
+U008,M009,Database,Computer Vision,230,In Progress,5,2025-07-23
+U021,M020,Cloud,Linux,166,In Progress,5,2026-04-18
+U023,M012,Cloud,Cloud Computing,168,Completed,3,2025-08-05
+U038,M003,Database,Python Programming,44,In Progress,1,2026-02-13
+U020,M004,Programming,Data Science,105,Not Started,2,2025-09-27
+U025,M014,DevOps,Azure,45,Not Started,4,2025-11-11
+U012,M016,Database,Big Data,147,Not Started,2,2025-09-04
+U011,M016,Analytics,Big Data,45,Completed,3,2025-10-28
+U040,M002,Analytics,Deep Learning,12,In Progress,2,2026-03-08
+U053,M013,DevOps,AWS,139,Not Started,4,2025-11-18
+U044,M016,Cloud,Big Data,191,In Progress,4,2026-03-22
+U006,M019,AI,Kubernetes,213,Completed,3,2026-05-30
+U018,M008,DevOps,NLP,83,Completed,4,2025-08-30
+U048,M025,Cloud,AI Ethics,150,Not Started,1,2025-08-26
+U008,M009,DevOps,Computer Vision,220,In Progress,5,2026-05-25
+U049,M024,Cloud,Business Analytics,149,Completed,4,2026-04-24
+U048,M021,Programming,GitHub,86,Completed,4,2026-02-01
+U023,M003,Cloud,Python Programming,231,Completed,2,2026-02-28
+U052,M024,DevOps,Business Analytics,186,In Progress,5,2025-07-27
+U028,M006,DevOps,Power BI,45,Completed,2,2026-05-16
+U037,M012,DevOps,Cloud Computing,81,Not Started,5,2026-03-21
+U021,M023,Analytics,Java,84,Not Started,3,2025-09-25
+U058,M022,AI,Web Development,44,In Progress,1,2026-01-25
+U056,M021,Programming,GitHub,189,Completed,2,2026-04-02
+U046,M011,Programming,Excel Analytics,204,Not Started,4,2025-10-08
+U010,M019,Database,Kubernetes,78,Not Started,4,2025-12-05
+U029,M003,Database,Python Programming,213,Completed,4,2025-09-25
+U048,M009,Database,Computer Vision,234,In Progress,4,2025-10-09
+U021,M019,AI,Kubernetes,232,Not Started,1,2025-10-24
+U041,M022,Database,Web Development,101,Completed,5,2025-11-24
+U014,M014,Programming,Azure,136,In Progress,3,2026-01-21
+U022,M018,DevOps,Docker,43,Not Started,4,2025-12-22
+U058,M022,AI,Web Development,21,Completed,4,2026-06-07
+U008,M006,Cloud,Power BI,126,Completed,4,2026-03-04
+U045,M005,Database,SQL Basics,87,Completed,3,2026-04-29
+U042,M012,Analytics,Cloud Computing,31,In Progress,2,2026-05-20
+U026,M021,Analytics,GitHub,195,Not Started,2,2025-11-08
+U042,M003,Database,Python Programming,34,Completed,2,2025-10-14
+U005,M005,DevOps,SQL Basics,67,Not Started,4,2026-06-11
+U001,M023,Analytics,Java,219,Completed,4,2025-06-25
+U009,M016,AI,Big Data,68,In Progress,1,2026-04-24
+U007,M011,Analytics,Excel Analytics,235,In Progress,2,2025-12-02
+U050,M025,Programming,AI Ethics,174,Not Started,2,2026-05-11
+U034,M019,AI,Kubernetes,166,Not Started,2,2025-11-02
+U023,M024,Programming,Business Analytics,170,Not Started,2,2025-11-17
+U040,M022,Cloud,Web Development,230,Completed,1,2026-04-25
+U009,M025,AI,AI Ethics,160,Not Started,4,2025-12-18
+U028,M011,Programming,Excel Analytics,73,In Progress,1,2026-02-08
+U036,M020,DevOps,Linux,194,Not Started,3,2025-06-27
+U002,M022,Analytics,Web Development,62,Not Started,5,2025-09-28
+U013,M024,Cloud,Business Analytics,85,Not Started,1,2026-02-13
+U032,M013,AI,AWS,71,In Progress,5,2026-05-10
+U034,M001,Analytics,Machine Learning,91,Completed,4,2025-08-28
+U027,M012,DevOps,Cloud Computing,184,Completed,4,2026-05-09
+U002,M019,AI,Kubernetes,13,In Progress,2,2026-05-26
+U060,M002,Cloud,Deep Learning,139,In Progress,5,2025-11-15
+U028,M023,Cloud,Java,31,Not Started,5,2025-09-13
+U040,M005,Analytics,SQL Basics,31,In Progress,1,2025-09-27
+U059,M007,Programming,Tableau,147,In Progress,4,2025-08-19
+U041,M025,Database,AI Ethics,184,Not Started,1,2026-01-08
+U045,M014,Database,Azure,226,Completed,1,2026-02-10
+U006,M014,AI,Azure,126,Not Started,5,2026-05-18
+U020,M022,Database,Web Development,178,Not Started,2,2026-04-15
+U001,M023,Programming,Java,189,Completed,2,2025-10-04
+U023,M017,DevOps,Spark,210,Not Started,3,2026-03-22
+U024,M005,Database,SQL Basics,209,In Progress,1,2026-05-31
+U022,M014,Analytics,Azure,144,Completed,3,2025-06-16
+U037,M021,AI,GitHub,137,In Progress,5,2025-12-13
+U004,M016,DevOps,Big Data,52,In Progress,2,2026-02-05
+U050,M004,DevOps,Data Science,182,Not Started,1,2026-02-19
+U048,M017,AI,Spark,21,Completed,2,2026-05-23
+U031,M012,Cloud,Cloud Computing,48,Completed,1,2025-09-05
+U052,M023,Database,Java,177,In Progress,2,2026-01-02
+U016,M014,Database,Azure,91,In Progress,1,2025-08-27
+U024,M004,DevOps,Data Science,182,Completed,2,2026-02-21
+U052,M017,AI,Spark,112,Completed,4,2026-01-22
+U050,M010,Analytics,Statistics,32,Not Started,4,2026-06-11
+U024,M007,Analytics,Tableau,154,In Progress,5,2026-02-11
+U030,M012,DevOps,Cloud Computing,136,Completed,5,2026-02-10
+U010,M001,Cloud,Machine Learning,16,Completed,5,2025-12-20
+U041,M023,AI,Java,95,Completed,4,2026-01-09
+U007,M007,DevOps,Tableau,70,In Progress,4,2026-05-16
+U010,M023,Analytics,Java,33,Completed,2,2025-09-22
+U027,M023,Analytics,Java,127,Not Started,1,2025-08-22
+U007,M017,Programming,Spark,173,In Progress,1,2025-08-16
+U037,M002,Cloud,Deep Learning,179,Completed,2,2026-01-17
+U017,M011,Cloud,Excel Analytics,189,Not Started,3,2026-01-04
+U029,M009,Programming,Computer Vision,29,Completed,2,2025-08-20
+U007,M005,AI,SQL Basics,52,In Progress,4,2026-01-06
+U027,M004,DevOps,Data Science,101,Completed,4,2026-01-09
+U030,M009,AI,Computer Vision,33,Completed,3,2025-06-20
+U045,M020,AI,Linux,65,In Progress,2,2026-04-30
+U046,M008,Analytics,NLP,111,Not Started,1,2025-07-04
+U020,M009,Programming,Computer Vision,17,In Progress,4,2025-09-04
+U048,M018,Programming,Docker,34,In Progress,1,2026-04-05
+U008,M001,AI,Machine Learning,222,Completed,2,2026-03-06
+U053,M013,Analytics,AWS,185,Not Started,1,2025-08-21
+U038,M009,AI,Computer Vision,15,Completed,2,2025-07-20
+U029,M005,AI,SQL Basics,226,In Progress,1,2026-05-25
+U030,M002,Programming,Deep Learning,156,In Progress,4,2025-10-04
+U002,M013,Database,AWS,119,Completed,3,2026-02-26
+U059,M006,Analytics,Power BI,81,In Progress,2,2026-05-29
+U040,M020,DevOps,Linux,72,Not Started,3,2025-10-03
+U027,M018,Cloud,Docker,25,Completed,3,2025-12-01
+U009,M014,Programming,Azure,174,Not Started,2,2025-07-28
+U052,M018,AI,Docker,107,Not Started,3,2025-10-13
+U035,M016,Analytics,Big Data,154,Not Started,3,2025-11-29
+U018,M006,AI,Power BI,91,Not Started,2,2026-05-31
+U058,M025,Analytics,AI Ethics,24,In Progress,5,2025-12-14
+U050,M019,Programming,Kubernetes,50,Completed,2,2025-07-14
+U016,M009,DevOps,Computer Vision,218,Not Started,1,2026-02-23
+U037,M013,Analytics,AWS,224,Completed,2,2026-02-14
+U038,M011,Database,Excel Analytics,188,In Progress,5,2026-06-01
+U046,M023,Analytics,Java,155,Not Started,2,2025-08-31
+U013,M016,DevOps,Big Data,89,Completed,4,2026-05-27
+U006,M002,Programming,Deep Learning,164,Completed,1,2025-09-19
+U031,M001,Analytics,Machine Learning,167,Completed,2,2025-12-23
+U046,M006,Analytics,Power BI,25,Completed,2,2025-08-19
+U046,M005,AI,SQL Basics,226,Not Started,3,2026-05-09
+U024,M023,Database,Java,111,Not Started,1,2025-12-25
+U020,M011,Programming,Excel Analytics,50,Not Started,4,2025-07-23
+U032,M021,Analytics,GitHub,54,Not Started,5,2025-06-25
+U057,M020,Analytics,Linux,67,Not Started,5,2026-03-18
+U025,M010,Database,Statistics,186,In Progress,2,2026-03-17
+U047,M001,Database,Machine Learning,156,In Progress,5,2026-05-30
+U012,M020,Analytics,Linux,217,Not Started,2,2025-07-23
+U037,M004,Cloud,Data Science,46,In Progress,1,2026-02-14
+U023,M011,Programming,Excel Analytics,172,Completed,3,2025-10-30
+U001,M009,Programming,Computer Vision,73,Not Started,1,2025-12-18
+U017,M004,Database,Data Science,10,Completed,4,2025-11-03
+U047,M014,Programming,Azure,236,In Progress,4,2025-12-04
+U023,M018,Cloud,Docker,35,In Progress,5,2025-07-17
+U049,M022,Programming,Web Development,51,In Progress,1,2026-05-29
+U019,M001,Analytics,Machine Learning,76,Completed,1,2025-12-22
+U011,M013,Programming,AWS,197,Completed,5,2026-04-29
+U022,M020,DevOps,Linux,238,In Progress,1,2025-11-07
+U042,M006,DevOps,Power BI,237,In Progress,2,2026-05-19
+U007,M011,Programming,Excel Analytics,58,In Progress,5,2025-09-12
+U017,M022,Analytics,Web Development,86,Completed,1,2026-05-21
+U026,M019,DevOps,Kubernetes,225,In Progress,2,2026-05-19
+U024,M001,Cloud,Machine Learning,32,In Progress,5,2025-10-13
+U013,M004,AI,Data Science,62,Completed,3,2026-05-05
+U031,M004,Analytics,Data Science,210,In Progress,4,2025-10-08
+U058,M022,Analytics,Web Development,33,Not Started,5,2025-11-29
+U012,M012,Cloud,Cloud Computing,104,Completed,4,2026-05-24
+U017,M015,Cloud,Data Engineering,77,Completed,3,2025-08-31
+U004,M005,Database,SQL Basics,180,Completed,1,2025-07-08
+U023,M018,Cloud,Docker,203,Not Started,2,2025-09-05
+U004,M013,DevOps,AWS,117,Not Started,4,2025-08-26
+U057,M008,Cloud,NLP,86,Completed,4,2026-05-29
+U033,M019,DevOps,Kubernetes,214,Not Started,5,2026-04-01
+U008,M025,Cloud,AI Ethics,54,Completed,2,2026-03-09
+U009,M002,Cloud,Deep Learning,30,Not Started,4,2026-03-04
+U053,M021,Programming,GitHub,223,Not Started,3,2026-01-03
+U059,M024,AI,Business Analytics,32,In Progress,5,2025-11-24
+U036,M011,Analytics,Excel Analytics,143,In Progress,1,2025-06-22
+U040,M019,DevOps,Kubernetes,210,In Progress,1,2025-11-15
+U010,M005,DevOps,SQL Basics,160,Not Started,1,2026-04-22
+U037,M025,AI,AI Ethics,211,In Progress,5,2025-12-21
+U057,M014,Analytics,Azure,108,Not Started,4,2025-08-27
+U039,M016,AI,Big Data,54,In Progress,4,2026-04-03
+U040,M020,Database,Linux,187,In Progress,1,2025-11-25
+U057,M011,Database,Excel Analytics,70,Completed,4,2026-01-29
+U058,M012,AI,Cloud Computing,96,In Progress,3,2026-01-23
+U054,M016,Database,Big Data,185,Completed,2,2026-04-08
+U020,M024,Cloud,Business Analytics,208,In Progress,3,2025-11-14
+U039,M021,AI,GitHub,58,In Progress,2,2025-11-19
+U048,M016,DevOps,Big Data,232,In Progress,1,2025-09-25
+U051,M006,AI,Power BI,89,Not Started,5,2025-11-21
+U009,M025,DevOps,AI Ethics,235,Not Started,1,2026-03-19
+U013,M007,AI,Tableau,73,Completed,4,2026-05-21
+U059,M012,Database,Cloud Computing,60,In Progress,3,2025-10-21
+U033,M013,Database,AWS,41,Not Started,1,2026-02-12
+U024,M016,DevOps,Big Data,124,Completed,4,2025-08-19
+U036,M012,Analytics,Cloud Computing,51,In Progress,1,2026-01-21
+U002,M013,AI,AWS,51,Not Started,2,2026-02-22
+U042,M008,Database,NLP,62,In Progress,4,2025-09-26
+U002,M025,Database,AI Ethics,12,In Progress,2,2025-07-19
+U012,M020,AI,Linux,67,In Progress,5,2026-01-10
+U046,M023,Database,Java,80,In Progress,4,2025-12-19
+U030,M009,Programming,Computer Vision,129,In Progress,5,2025-07-31
+U026,M019,AI,Kubernetes,11,Not Started,3,2025-09-01
+U042,M020,DevOps,Linux,82,In Progress,1,2025-10-12
+U005,M011,Analytics,Excel Analytics,173,In Progress,3,2026-02-02
+U042,M023,Database,Java,86,Completed,2,2025-09-24
+U049,M008,AI,NLP,216,Not Started,4,2025-07-12
+U021,M022,Programming,Web Development,194,Completed,4,2026-01-15
+U017,M014,Cloud,Azure,109,Not Started,1,2025-08-21
+U046,M019,Programming,Kubernetes,97,Not Started,2,2025-06-29
+U035,M021,Cloud,GitHub,181,In Progress,5,2026-01-13
+U055,M006,Database,Power BI,234,Not Started,2,2026-01-16
+U007,M016,Programming,Big Data,199,In Progress,5,2026-03-14
+U044,M011,Database,Excel Analytics,32,Completed,3,2026-02-21
+U048,M010,Cloud,Statistics,211,In Progress,3,2026-02-02
+U038,M010,Cloud,Statistics,227,Completed,4,2026-05-19
+U056,M021,DevOps,GitHub,158,Not Started,1,2025-10-17
+U057,M007,DevOps,Tableau,40,Not Started,4,2025-09-17
+U020,M014,AI,Azure,232,Completed,2,2026-03-05
+U022,M014,DevOps,Azure,238,In Progress,2,2026-01-05
+U056,M023,Programming,Java,209,Completed,4,2025-12-27
+U041,M006,Analytics,Power BI,172,Completed,1,2025-10-27
+U018,M007,Programming,Tableau,157,Completed,4,2026-05-01
+U009,M020,Cloud,Linux,172,In Progress,4,2025-11-08
+U031,M013,AI,AWS,19,Not Started,2,2025-12-06
+U001,M011,DevOps,Excel Analytics,58,Completed,1,2025-07-30
+U047,M008,Programming,NLP,187,In Progress,3,2026-04-10
+U007,M013,DevOps,AWS,160,In Progress,2,2026-05-13
+U053,M002,Analytics,Deep Learning,84,In Progress,5,2025-08-14
+U034,M011,Cloud,Excel Analytics,237,Not Started,2,2025-12-22
+U058,M016,Analytics,Big Data,202,Completed,2,2025-11-21
+U002,M008,Programming,NLP,196,Completed,2,2026-06-04
+U038,M017,Programming,Spark,41,In Progress,1,2025-12-05
+U057,M021,Analytics,GitHub,207,Not Started,5,2026-05-22
+U039,M002,Database,Deep Learning,37,Not Started,1,2026-05-22
+U045,M004,Cloud,Data Science,123,In Progress,1,2025-09-08
+U017,M016,Database,Big Data,49,Completed,1,2026-01-12
+U027,M022,AI,Web Development,179,Not Started,3,2025-08-01
+U039,M023,Programming,Java,117,Completed,5,2025-08-03
+U008,M010,AI,Statistics,210,Completed,4,2026-03-06
+U039,M007,Analytics,Tableau,222,Not Started,2,2025-12-14
+U046,M014,Analytics,Azure,51,Completed,5,2025-10-04
+U059,M007,Database,Tableau,133,In Progress,2,2026-06-14
+U001,M022,AI,Web Development,38,Not Started,4,2026-03-31
+U006,M025,DevOps,AI Ethics,29,Not Started,1,2026-02-04
+U042,M008,Cloud,NLP,85,In Progress,4,2026-05-21
+U007,M006,AI,Power BI,228,In Progress,3,2025-07-04
+U021,M014,Database,Azure,39,Completed,1,2026-06-11
+U055,M005,Database,SQL Basics,175,Completed,3,2025-12-14
+U058,M015,DevOps,Data Engineering,78,Not Started,1,2025-12-07
+U053,M011,Programming,Excel Analytics,39,In Progress,4,2025-10-25
+U018,M013,Database,AWS,227,In Progress,4,2025-07-18
+U057,M006,AI,Power BI,43,Not Started,1,2026-03-26
+U007,M014,DevOps,Azure,133,Not Started,4,2026-03-15
+U040,M013,Analytics,AWS,166,Completed,2,2025-10-11
+U059,M016,AI,Big Data,237,In Progress,4,2026-05-23
+U005,M009,Database,Computer Vision,90,Completed,5,2025-08-24
+U047,M019,Programming,Kubernetes,181,In Progress,5,2025-09-21
+U045,M023,DevOps,Java,34,In Progress,2,2025-10-12
+U023,M022,Database,Web Development,174,In Progress,2,2025-09-03
+U058,M020,AI,Linux,12,Not Started,2,2025-09-30
+U055,M016,Cloud,Big Data,232,Completed,1,2025-10-07
+U021,M008,Analytics,NLP,81,Completed,5,2026-02-21
+U036,M021,Cloud,GitHub,113,Completed,1,2025-10-23
+U029,M019,Cloud,Kubernetes,32,In Progress,4,2026-01-05
+U008,M016,Database,Big Data,177,Completed,1,2025-11-21
+U027,M002,DevOps,Deep Learning,150,Completed,1,2025-08-10
+U040,M021,Analytics,GitHub,237,Not Started,5,2026-03-02
+U042,M022,Cloud,Web Development,97,In Progress,1,2026-02-21
+U055,M015,Analytics,Data Engineering,153,Not Started,5,2025-10-16
+U046,M022,Analytics,Web Development,193,In Progress,1,2026-04-27
+U049,M022,Programming,Web Development,10,In Progress,3,2025-07-26
+U052,M010,DevOps,Statistics,143,In Progress,1,2026-05-23
+U058,M006,Cloud,Power BI,45,Not Started,4,2026-04-22
+U017,M020,Programming,Linux,58,Completed,4,2026-02-25
+U030,M007,Database,Tableau,96,Completed,4,2026-05-23
+U060,M021,Database,GitHub,160,Completed,4,2025-10-24
+U043,M019,DevOps,Kubernetes,44,In Progress,1,2025-09-17
+U048,M002,DevOps,Deep Learning,120,Not Started,4,2025-09-28
+U050,M006,Database,Power BI,158,Completed,2,2026-04-23
+U025,M022,DevOps,Web Development,165,In Progress,5,2025-12-01
+U027,M020,Database,Linux,205,Completed,3,2025-11-24
+U022,M010,Cloud,Statistics,216,Completed,2,2025-11-16
+U039,M023,Database,Java,141,In Progress,5,2026-01-06
+U046,M024,DevOps,Business Analytics,171,Completed,2,2026-02-28
+U040,M023,Analytics,Java,185,In Progress,2,2025-06-17
+U042,M006,DevOps,Power BI,148,Not Started,3,2025-06-17
+U008,M025,Analytics,AI Ethics,153,In Progress,5,2025-08-27
+U043,M023,Cloud,Java,182,Not Started,5,2026-01-20
+U057,M014,AI,Azure,143,Completed,1,2025-12-02
+U010,M002,Database,Deep Learning,24,Completed,3,2026-03-25
+U019,M022,Analytics,Web Development,47,Completed,3,2026-03-03
+U049,M018,AI,Docker,101,In Progress,1,2025-08-04
+U056,M022,Database,Web Development,153,Completed,5,2025-11-28
+U016,M017,Database,Spark,83,Not Started,1,2025-12-02
+U025,M014,Database,Azure,90,Not Started,1,2026-06-09
+U048,M009,Programming,Computer Vision,168,In Progress,2,2025-07-26
+U046,M023,Database,Java,104,Not Started,5,2025-08-11
+U013,M025,Database,AI Ethics,59,In Progress,4,2026-03-17
+U044,M003,Programming,Python Programming,54,Not Started,5,2026-04-15
+U025,M002,Cloud,Deep Learning,81,Not Started,3,2026-04-10
+U011,M019,Analytics,Kubernetes,11,In Progress,4,2025-06-17
+U060,M005,AI,SQL Basics,49,In Progress,5,2026-05-20
+U050,M021,DevOps,GitHub,225,Not Started,3,2025-10-07
+U051,M019,DevOps,Kubernetes,101,Completed,3,2025-09-19
+U015,M006,DevOps,Power BI,27,Not Started,2,2025-11-15
+U035,M018,Cloud,Docker,33,In Progress,2,2026-02-26
+U043,M011,Analytics,Excel Analytics,102,In Progress,2,2025-08-03
+U034,M016,DevOps,Big Data,220,Not Started,1,2026-04-18
+U043,M012,Cloud,Cloud Computing,71,Not Started,5,2025-08-01
+U016,M002,Database,Deep Learning,236,In Progress,4,2026-04-18
+U025,M009,DevOps,Computer Vision,195,In Progress,1,2025-09-24
+U053,M025,Analytics,AI Ethics,141,Not Started,4,2025-10-09
+U003,M010,Database,Statistics,59,In Progress,5,2026-05-04
+U007,M006,DevOps,Power BI,146,Completed,1,2026-02-28
+U043,M021,Programming,GitHub,231,Not Started,4,2026-04-23
+U014,M018,Database,Docker,234,Not Started,4,2025-07-19
+U053,M003,Database,Python Programming,185,Completed,1,2025-10-23
+U046,M011,AI,Excel Analytics,32,Completed,1,2026-03-16
+U051,M009,DevOps,Computer Vision,28,Not Started,2,2026-02-03
+U027,M013,Cloud,AWS,171,In Progress,4,2026-01-05
+U002,M013,Database,AWS,40,Not Started,1,2025-07-22
+U047,M020,AI,Linux,203,Not Started,5,2026-05-23
+U045,M003,Analytics,Python Programming,138,Completed,3,2025-06-29
+U020,M020,AI,Linux,82,In Progress,4,2025-11-25
+U053,M022,AI,Web Development,131,Completed,5,2026-02-23
+U009,M024,Cloud,Business Analytics,213,Not Started,3,2025-07-26
+U010,M010,Database,Statistics,237,Not Started,3,2026-06-10
+U036,M018,Programming,Docker,41,Completed,1,2025-08-26
+U039,M013,DevOps,AWS,150,Completed,3,2026-02-28
+U048,M024,Database,Business Analytics,98,Completed,4,2025-07-20
+U055,M017,Programming,Spark,51,Completed,2,2025-08-04
+U054,M009,Programming,Computer Vision,39,Completed,5,2026-05-19
+U055,M025,DevOps,AI Ethics,128,Not Started,5,2026-05-09
+U019,M022,AI,Web Development,74,Completed,2,2025-08-22
+U032,M011,Analytics,Excel Analytics,42,Not Started,2,2026-04-25
+U019,M020,AI,Linux,240,Completed,3,2025-10-10
+U029,M011,DevOps,Excel Analytics,178,In Progress,5,2026-03-29
+U037,M019,Analytics,Kubernetes,216,In Progress,4,2026-03-21
+U001,M011,Programming,Excel Analytics,211,Completed,4,2026-01-25
+U054,M012,Programming,Cloud Computing,183,Not Started,3,2025-10-13
+U030,M015,Analytics,Data Engineering,208,In Progress,4,2025-09-06
+U007,M006,Database,Power BI,165,Completed,3,2026-04-05
+U058,M018,Programming,Docker,77,Not Started,1,2026-05-08
+U058,M001,DevOps,Machine Learning,171,Completed,5,2025-08-23
+U026,M025,DevOps,AI Ethics,64,Completed,5,2026-02-02
+U035,M018,Cloud,Docker,177,Completed,3,2025-11-27
+U015,M025,DevOps,AI Ethics,197,In Progress,2,2025-10-21
+U033,M017,AI,Spark,111,In Progress,5,2026-06-10
+U043,M008,DevOps,NLP,185,Completed,5,2026-04-05
+U029,M006,Programming,Power BI,154,Not Started,2,2025-10-11
+U023,M002,Programming,Deep Learning,204,In Progress,2,2026-05-14
+U017,M012,Programming,Cloud Computing,20,Not Started,2,2025-09-23
+U059,M012,Cloud,Cloud Computing,130,In Progress,1,2026-05-26
+U042,M011,AI,Excel Analytics,190,Not Started,3,2026-02-01
+U038,M018,DevOps,Docker,54,In Progress,4,2025-12-10
+U038,M021,AI,GitHub,142,In Progress,4,2026-02-21
+U034,M013,Analytics,AWS,219,In Progress,4,2025-10-12
+U057,M020,AI,Linux,138,Completed,4,2026-03-23
+U015,M003,DevOps,Python Programming,174,In Progress,2,2026-03-31
+U012,M006,Analytics,Power BI,164,Not Started,1,2025-07-12
+U015,M014,Analytics,Azure,194,Completed,4,2025-07-05
+U031,M016,Programming,Big Data,161,Completed,4,2026-06-04
+U016,M002,Programming,Deep Learning,156,Not Started,2,2026-04-08
+U041,M017,AI,Spark,238,Not Started,2,2026-05-18
+U011,M009,Programming,Computer Vision,142,In Progress,5,2025-08-31
+U041,M001,Database,Machine Learning,196,Not Started,3,2026-05-03
+U014,M015,DevOps,Data Engineering,130,In Progress,2,2026-02-23
+U054,M014,DevOps,Azure,46,Not Started,2,2025-07-31
+U043,M017,Analytics,Spark,52,Not Started,3,2025-10-26
+U039,M019,AI,Kubernetes,68,In Progress,4,2026-04-09
+U007,M001,Programming,Machine Learning,143,Not Started,4,2026-03-31
+U039,M004,Programming,Data Science,131,Not Started,5,2026-05-27
+U057,M018,DevOps,Docker,202,Completed,1,2025-10-12
+U043,M005,DevOps,SQL Basics,148,Completed,4,2025-09-21
+U027,M012,AI,Cloud Computing,188,Not Started,4,2026-02-18
+U052,M016,Cloud,Big Data,99,Not Started,5,2026-04-26
+U028,M005,Analytics,SQL Basics,132,Completed,1,2026-01-21
+U039,M018,Cloud,Docker,75,Completed,1,2025-06-17
+U048,M001,DevOps,Machine Learning,143,Completed,5,2026-06-12
+U025,M021,Programming,GitHub,186,In Progress,4,2025-12-12
+U007,M005,Cloud,SQL Basics,176,Not Started,3,2026-02-02
+U055,M018,Cloud,Docker,154,In Progress,5,2026-01-25
+U044,M013,Programming,AWS,115,Not Started,5,2025-10-11
+U012,M012,DevOps,Cloud Computing,152,In Progress,3,2026-01-09
+U037,M012,Database,Cloud Computing,111,Not Started,2,2025-07-13
+U008,M024,Programming,Business Analytics,124,Not Started,2,2026-04-25
+U014,M017,Cloud,Spark,211,In Progress,5,2025-08-05
+U045,M022,Database,Web Development,23,Completed,4,2025-07-25
+U001,M003,Programming,Python Programming,130,Not Started,4,2026-05-01
+U005,M009,Programming,Computer Vision,104,Completed,5,2026-05-27
+U047,M013,Cloud,AWS,167,Not Started,5,2026-01-20
+U046,M020,AI,Linux,208,Completed,4,2025-11-03
+U001,M007,Database,Tableau,215,Not Started,3,2026-03-08
+U003,M020,DevOps,Linux,142,Not Started,2,2025-08-05
+U011,M022,AI,Web Development,102,Completed,1,2026-03-27
+U006,M009,Cloud,Computer Vision,100,Not Started,4,2025-11-20
+U038,M007,DevOps,Tableau,13,Not Started,1,2026-04-30
+U036,M010,Database,Statistics,222,Not Started,5,2025-12-19
+U023,M009,Programming,Computer Vision,165,Completed,4,2025-11-21
+U037,M001,Analytics,Machine Learning,54,In Progress,5,2026-04-22
+U036,M003,DevOps,Python Programming,85,In Progress,1,2025-09-26
+U017,M018,DevOps,Docker,74,Not Started,4,2025-12-04
+U037,M016,Programming,Big Data,203,In Progress,4,2025-07-02
+U030,M019,AI,Kubernetes,133,Completed,3,2026-05-12
+U025,M021,Programming,GitHub,183,Not Started,2,2026-01-05
+U027,M012,DevOps,Cloud Computing,147,Completed,3,2026-02-08
+U019,M003,Cloud,Python Programming,182,Not Started,3,2026-05-08
+U036,M006,Cloud,Power BI,90,In Progress,2,2025-08-26
+U018,M006,Database,Power BI,184,Completed,4,2026-03-05
+U016,M024,Programming,Business Analytics,233,In Progress,2,2026-02-18
+U013,M008,DevOps,NLP,101,Completed,1,2026-04-15
+U059,M003,Database,Python Programming,179,In Progress,5,2026-06-12
+U049,M018,AI,Docker,227,In Progress,3,2025-08-02
+U021,M016,DevOps,Big Data,232,In Progress,4,2026-03-14
+U049,M017,Analytics,Spark,111,Completed,5,2026-04-11
+U004,M017,Cloud,Spark,132,Not Started,1,2025-10-01
+U023,M013,Database,AWS,208,Completed,4,2026-04-15
+U045,M017,Cloud,Spark,90,Not Started,1,2026-06-09
+U044,M007,Cloud,Tableau,158,Completed,3,2025-12-12
+U040,M009,Programming,Computer Vision,150,In Progress,2,2026-01-29
+U031,M020,Analytics,Linux,103,Completed,4,2025-11-10
+U014,M014,Database,Azure,202,In Progress,3,2025-11-22
+U018,M015,Programming,Data Engineering,156,Completed,5,2025-06-29
+U015,M004,Database,Data Science,79,Completed,5,2025-11-06
+U055,M013,Programming,AWS,47,Not Started,2,2025-10-16
+U052,M001,Programming,Machine Learning,117,In Progress,2,2025-07-28
+U034,M018,Database,Docker,90,In Progress,3,2026-02-07
+U036,M019,AI,Kubernetes,111,Completed,2,2026-05-16
+U014,M009,Cloud,Computer Vision,224,Not Started,1,2025-10-28
+U048,M011,Analytics,Excel Analytics,102,In Progress,5,2025-09-03
+U060,M009,Analytics,Computer Vision,15,In Progress,1,2025-12-18
+U056,M022,DevOps,Web Development,60,Not Started,5,2025-07-18
+U042,M018,Programming,Docker,209,In Progress,3,2025-12-31
+U044,M017,Cloud,Spark,208,Not Started,4,2026-05-06
+U025,M020,Analytics,Linux,128,Not Started,2,2026-03-22
+U041,M011,Cloud,Excel Analytics,171,Not Started,5,2025-11-20
+U055,M003,AI,Python Programming,51,In Progress,2,2026-01-06
+U021,M021,Analytics,GitHub,191,In Progress,5,2025-07-20
+U026,M009,Cloud,Computer Vision,209,In Progress,5,2025-09-22
+U029,M014,Programming,Azure,57,Completed,2,2026-02-15
+U043,M009,Database,Computer Vision,189,Not Started,1,2026-02-28
+U011,M013,AI,AWS,34,Completed,4,2025-09-08
+U004,M001,Cloud,Machine Learning,144,Completed,1,2026-02-01
+U040,M005,AI,SQL Basics,177,In Progress,3,2026-02-18
+U016,M024,Analytics,Business Analytics,123,Not Started,2,2026-04-09
+U034,M006,AI,Power BI,18,Not Started,3,2025-12-31
+U056,M016,Cloud,Big Data,232,Not Started,3,2025-09-08
+U029,M005,Database,SQL Basics,148,Completed,5,2025-08-14
+U030,M021,Database,GitHub,172,Not Started,4,2025-09-20
+U041,M021,DevOps,GitHub,89,In Progress,4,2025-09-12
+U015,M003,Cloud,Python Programming,88,In Progress,4,2026-02-02
+U010,M010,AI,Statistics,10,Not Started,2,2025-12-21
+U019,M016,DevOps,Big Data,12,Not Started,4,2025-10-14
+U020,M001,Cloud,Machine Learning,214,In Progress,5,2026-02-17
+U051,M001,DevOps,Machine Learning,105,Completed,4,2025-09-01
+U028,M013,Programming,AWS,51,Not Started,4,2025-12-04
+U015,M009,AI,Computer Vision,118,Not Started,2,2025-09-24
+U049,M020,Database,Linux,185,In Progress,3,2025-07-18
+U048,M018,Analytics,Docker,115,Completed,1,2026-03-14
+U009,M010,AI,Statistics,173,In Progress,5,2025-10-27
+U018,M023,DevOps,Java,135,Completed,3,2026-06-06
+U010,M002,DevOps,Deep Learning,15,Completed,1,2026-01-22
+U018,M005,Database,SQL Basics,122,Not Started,1,2026-02-16
+U006,M005,AI,SQL Basics,136,Completed,3,2025-11-12
+U020,M016,Analytics,Big Data,128,Not Started,1,2025-12-28
+U006,M025,Programming,AI Ethics,24,In Progress,4,2026-05-10
+U035,M016,Programming,Big Data,59,In Progress,4,2026-06-09
+U008,M025,Database,AI Ethics,73,In Progress,4,2026-02-09
+U048,M002,Programming,Deep Learning,127,Not Started,1,2025-09-22
+U043,M007,Cloud,Tableau,109,Not Started,3,2026-01-01
+U011,M021,Database,GitHub,20,Not Started,5,2025-09-22
+U008,M009,Cloud,Computer Vision,173,In Progress,2,2025-12-13
+U057,M002,Database,Deep Learning,65,Completed,2,2025-07-26
+U028,M011,AI,Excel Analytics,52,In Progress,5,2026-04-15
+U026,M008,AI,NLP,20,Not Started,4,2025-06-28
+U039,M005,Analytics,SQL Basics,207,Completed,2,2026-03-27
+U032,M003,Database,Python Programming,168,In Progress,1,2026-05-16
+U023,M021,Programming,GitHub,189,Not Started,1,2026-04-12
+U032,M008,Analytics,NLP,152,Not Started,3,2025-11-03
+U047,M007,AI,Tableau,186,In Progress,3,2026-04-08
+U017,M002,Cloud,Deep Learning,190,In Progress,5,2026-01-16
+U035,M023,Cloud,Java,58,Not Started,2,2025-09-10
+U023,M011,Database,Excel Analytics,129,In Progress,5,2025-09-05
+U011,M003,DevOps,Python Programming,49,In Progress,3,2026-02-01
+U035,M012,Cloud,Cloud Computing,10,Not Started,5,2025-12-03
+U047,M006,AI,Power BI,168,In Progress,5,2026-02-13
+U021,M024,AI,Business Analytics,178,Not Started,4,2026-03-10
+U034,M022,Cloud,Web Development,206,Not Started,2,2025-08-06
+U019,M011,Cloud,Excel Analytics,174,In Progress,1,2026-04-27
+U034,M022,AI,Web Development,21,Completed,2,2026-05-30
+U013,M004,Cloud,Data Science,59,Completed,1,2025-08-27
+U042,M013,Database,AWS,135,Not Started,5,2025-06-21
+U038,M009,AI,Computer Vision,103,Completed,5,2026-05-10
